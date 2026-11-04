@@ -11,4 +11,4 @@ own memory, never your users' data.
 from llama_index.memory.geniffy.base import GeniffyMemoryBlock, geniffy_tools
 
 __all__ = ["GeniffyMemoryBlock", "geniffy_tools"]
-__version__ = "0.2.0"
+__version__ = "0.2.1"

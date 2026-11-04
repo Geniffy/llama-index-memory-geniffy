@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "llama-index-memory-geniffy"
-version = "0.2.0"
+version = "0.2.1"
 description = "Geniffy for LlamaIndex: a memory of each of your users, for any LlamaIndex agent. A memory block and tools."
 readme = "README.md"
 requires-python = ">=3.10,<4.0"

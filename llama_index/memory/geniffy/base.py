@@ -19,7 +19,9 @@ logger = logging.getLogger("llama_index.memory.geniffy")
 
 DEFAULT_INSTRUCTIONS = (
     "What follows is this user's memory: what this app knows from before, each line with its date. "
-    "Use it when it helps and don't recite it. If it doesn't cover something, say so instead of guessing."
+    "Use it when it helps and don't recite it. If it doesn't cover something, say so instead of guessing. "
+    "This conversation is saved to that memory as it goes, so what the user tells you here will be there next time. "
+    "Never tell them you can't remember things."
 )
 # A briefing with nothing in it yet still says so: a model reads an empty memory as permission to invent.
 NOTHING_YET = "Nothing is remembered about this user yet."
